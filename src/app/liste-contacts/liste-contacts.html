@@ -1,0 +1,34 @@
+
+
+<div class="liste-wrapper">
+  <h2>Liste des Contacts ({{ contacts.length }})</h2>
+
+ 
+  <input
+    [(ngModel)]="recherche"
+    placeholder="🔍 Rechercher un contact..."
+  />
+  <p class="resultat-count">{{ contactsFiltres.length }} résultat(s)</p>
+
+  <p *ngIf="contacts.length === 0" class="vide">
+    Aucun contact pour le moment.
+  </p>
+
+  
+  <ul *ngIf="contacts.length > 0">
+    <li *ngFor="let c of contactsFiltres; let i = index">
+      <span class="index">{{ i + 1 }}.</span>
+      <strong>{{ c.nom }}</strong>
+      — {{ c.email }}
+      <small *ngIf="c.telephone"> | {{ c.telephone }}</small>
+      <!-- Exercice 5A : Bouton suppression -->
+      <button class="btn-delete" (click)="supprimer(i)">x</button>
+    </li>
+  </ul>
+
+  <!-- Exercice 4 : Infos lifecycle -->
+  <p *ngIf="nombreAjouts > 0" class="stat">
+    {{ nombreAjouts }} contact(s) ajouté(s) depuis le chargement
+  </p>
+  <small class="date-chargement">Liste chargée à : {{ dateChargement }}</small>
+</div>

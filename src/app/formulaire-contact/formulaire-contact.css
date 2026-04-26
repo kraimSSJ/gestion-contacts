@@ -1,0 +1,16 @@
+/* formulaire-contact.component.css */
+section {
+  background: white;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.alerte-info {
+  background: #e3f2fd;
+  border-left: 4px solid #1565c0;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 8px;
+}

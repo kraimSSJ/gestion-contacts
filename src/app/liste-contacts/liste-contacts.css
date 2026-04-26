@@ -1,0 +1,46 @@
+/* liste-contacts.component.css */
+.liste-wrapper {
+  background: white;
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.vide {
+  color: #999;
+  font-style: italic;
+}
+
+.index {
+  color: #888;
+  font-size: 0.85em;
+}
+
+.btn-delete {
+  margin-left: auto;
+  background: transparent;
+  color: inherit;
+  padding: 2px 6px;
+  font-size: 0.85em;
+}
+
+.btn-delete:hover {
+  background: #ffeaea;
+}
+
+.stat {
+  font-size: 0.85em;
+  color: #555;
+  margin-top: 12px;
+}
+
+.date-chargement {
+  color: #aaa;
+  font-size: 0.8em;
+}
+
+.resultat-count {
+  font-size: 0.85em;
+  color: #666;
+  margin: 4px 0 12px;
+}
